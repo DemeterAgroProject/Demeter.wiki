@@ -47,6 +47,7 @@
 </details>
 
 <details> <summary> 6. Documentação do Projeto </summary>
+</details>
  
 
 <details> <summary> 7. Contato </summary>
