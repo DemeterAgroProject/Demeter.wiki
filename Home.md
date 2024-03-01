@@ -1,38 +1,64 @@
 
-## Documentação
-1. **Visão Geral**
+<details> <summary> 1. Visão Geral </summary>
+
    - Propósito 
+
    - Objetivo
+
    - Público-Alvo
+
    - Benefícios e Valor Agregado
+</details>
 
-2. **Instalação e Configuração**
+<details> <summary> 2. Instalação e Configuração </summary>
+
    - Requisitos de Sistema
+
    - Guia de Instalação
+
    - Configuração do Ambiente de Desenvolvimento
+</details>
 
-3. **Documentação do Usuário**
+<details> <summary>  3. Documentação do Usuário </summary>
+
    - Como Utilizar a Plataforma
+
    - Recursos Principais
+
    - FAQs (Perguntas Frequentes)
+</details>
 
-4. **Desenvolvimento**
+<details> <summary> 4. Desenvolvimento </summary>
+
    - Diretrizes de Contribuição
+
    - Arquitetura do Projeto
+
    - Ferramentas e Tecnologias Utilizadas
+</details>
 
-5. **Políticas**
+<details> <summary> 5. Políticas </summary>
+
    - Licenciamento do Código Fonte
-   - Política de Contribuição
-   - Código de Conduta
 
-6. **Documentação do Projeto**
+   - Política de Contribuição
+
+   - Código de Conduta
+</details>
+
+<details> <summary> 6. Documentação do Projeto </summary>
  
 
-7. **Contato**
-   - Como Entrar em Contato com a Equipe
-   - Suporte e Canais de Comunicação
+<details> <summary> 7. Contato </summary>
 
-8. **Histórico de Versões**
+   - Como Entrar em Contato com a Equipe
+
+   - Suporte e Canais de Comunicação
+</details>
+
+<details> <summary> 8. Histórico de Versões </summary>
+
    - Registro de Alterações
+
    - Notas de Lançamento
+</details>
