@@ -1,7 +1,5 @@
-# Sobre o Projeto
-O projeto Demeter é um repositório para o desenvolvimento de uma plataforma SaaS voltada para divulgar a oferta de serviços de equipamentos agrícolas, como tratores, colheitadeiras, etc.
 
-## Estrutura da Wiki
+## Documentação
 1. **Visão Geral**
    - Propósito 
    - Objetivo
