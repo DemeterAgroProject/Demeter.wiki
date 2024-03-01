@@ -3,7 +3,8 @@ O projeto Demeter é um repositório para o desenvolvimento de uma plataforma Sa
 
 ## Estrutura da Wiki
 1. **Visão Geral**
-   - Objetivos do Projeto
+   - Propósito 
+   - Objetivo
    - Público-Alvo
    - Benefícios e Valor Agregado
 
