@@ -16,16 +16,8 @@
 
 </details>
 
-<details> <summary> <b>2. Instalação e Configuração </b> </summary>
 
-   - Requisitos de Sistema
-
-   - Guia de Instalação
-
-   - Configuração do Ambiente de Desenvolvimento
-</details>
-
-<details> <summary>  <b>3. Documentação do Usuário </b> </summary>
+<details> <summary>  <b>2. Documentação do Usuário </b> </summary>
 
    - Como Utilizar a Plataforma
 
@@ -34,7 +26,7 @@
    - FAQs (Perguntas Frequentes)
 </details>
 
-<details> <summary> <b>4. Desenvolvimento </b> </summary>
+<details> <summary> <b>3. Desenvolvimento </b> </summary>
 
    - Diretrizes de Contribuição
 
@@ -43,7 +35,7 @@
    - Ferramentas e Tecnologias Utilizadas
 </details>
 
-<details> <summary> <b>5. Políticas </b> </summary>
+<details> <summary> <b>4. Políticas </b> </summary>
 
    - Licenciamento do Código Fonte
 
@@ -52,18 +44,10 @@
    - Código de Conduta
 </details>
 
-<details> <summary> <b>6. Documentação do Projeto </b> </summary>
-</details>
- 
-
-<details> <summary> <b>7. Contato </b> </summary>
-
-   - Como Entrar em Contato com a Equipe
-
-   - Suporte e Canais de Comunicação
+<details> <summary> <b>5. Documentação do Projeto </b> </summary>
 </details>
 
-<details> <summary> <b>8. Histórico de Versões </b> </summary>
+<details> <summary> <b>6. Histórico de Versões </b> </summary>
 
    - Registro de Alterações
 
