@@ -1,16 +1,22 @@
+![image](https://github.com/DemeterAgroProject/Demeter/assets/102392654/dea39106-ca41-4537-8217-1c7af4b33154)
 
-<details> <summary> 1. Visão Geral </summary>
+***
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=courier+ne&weight=700&duration=1000&pause=500&color=227913&center=true&vCenter=true&random=false&width=1250&lines=Agro+%C3%A9+tech%2C;Agro+%C3%A9+pop%2C;Agro+%C3%A9+tudo.;-+Adam+Sandler)](https://git.io/typing-svg)
+***
 
-   - [Propóstito](Propósito) 
+<details> <summary> <b>1. Visão Geral </b> </summary>
+
+   - [Propósito](Propósito) 
 
    - [Objetivo](Objetivo)
 
    - [Público-Alvo](Público-Alvo)
 
    - Benefícios e Valor Agregado
+
 </details>
 
-<details> <summary> 2. Instalação e Configuração </summary>
+<details> <summary> <b>2. Instalação e Configuração </b> </summary>
 
    - Requisitos de Sistema
 
@@ -19,7 +25,7 @@
    - Configuração do Ambiente de Desenvolvimento
 </details>
 
-<details> <summary>  3. Documentação do Usuário </summary>
+<details> <summary>  <b>3. Documentação do Usuário </b> </summary>
 
    - Como Utilizar a Plataforma
 
@@ -28,7 +34,7 @@
    - FAQs (Perguntas Frequentes)
 </details>
 
-<details> <summary> 4. Desenvolvimento </summary>
+<details> <summary> <b>4. Desenvolvimento </b> </summary>
 
    - Diretrizes de Contribuição
 
@@ -37,7 +43,7 @@
    - Ferramentas e Tecnologias Utilizadas
 </details>
 
-<details> <summary> 5. Políticas </summary>
+<details> <summary> <b>5. Políticas </b> </summary>
 
    - Licenciamento do Código Fonte
 
@@ -46,20 +52,30 @@
    - Código de Conduta
 </details>
 
-<details> <summary> 6. Documentação do Projeto </summary>
+<details> <summary> <b>6. Documentação do Projeto </b> </summary>
 </details>
  
 
-<details> <summary> 7. Contato </summary>
+<details> <summary> <b>7. Contato </b> </summary>
 
    - Como Entrar em Contato com a Equipe
 
    - Suporte e Canais de Comunicação
 </details>
 
-<details> <summary> 8. Histórico de Versões </summary>
+<details> <summary> <b>8. Histórico de Versões </b> </summary>
 
    - Registro de Alterações
 
    - Notas de Lançamento
 </details>
+
+### Tecnologias
+<img align="center" alt="NodeJS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">NodeJS
+<img align="center" alt="Fastify" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastify/fastify-original.svg">Fastify
+<img align="center" alt="Svelte" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg">Svelte
+
+### Ferramentas
+  <img align="center" alt="Git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">Git 
+  <img align="center" alt="GitHub" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">GitHub
+  <img align="center" alt="VScode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"> Visual Studio Code 
