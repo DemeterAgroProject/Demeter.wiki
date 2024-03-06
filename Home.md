@@ -6,9 +6,7 @@
 
 <details> <summary> <b>1. Visão Geral </b> </summary>
 
-   - [Propósito](Propósito) 
-
-   - [Objetivo](Objetivo)
+   - [Escopo](Escopo)
 
    - [Público-Alvo](Público-Alvo)
 
