@@ -46,11 +46,11 @@
 
    - [Protótipos](Protótipos)
 
-   - [Diagrama de casos de uso](Diagrama de casos de uso)
+   - [Diagrama de casos de uso](Diagrama_casos_de_uso)
 
-   - [Descrição dos casos de uso](Descrição dos casos de uso)
+   - [Descrição dos casos de uso](Descrição_casos_de_uso)
 
-   - [Diagrama de classes](Diagrama de classes)
+   - [Diagrama de classes](Diagrama_de_classes)
 
    - [Personas](Personas)
 </details>
