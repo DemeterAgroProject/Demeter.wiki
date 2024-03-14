@@ -43,6 +43,16 @@
 </details>
 
 <details> <summary> <b>5. Documentação do Projeto </b> </summary>
+
+   - [Protótipos](Protótipos)
+
+   - [Diagrama de casos de uso](Diagrama de casos de uso)
+
+   - [Descrição dos casos de uso](Descrição dos casos de uso)
+
+   - [Diagrama de classes](Diagrama de classes)
+
+   - [Personas](Personas)
 </details>
 
 <details> <summary> <b>6. Histórico de Versões </b> </summary>
